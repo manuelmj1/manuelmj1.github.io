@@ -8,12 +8,16 @@
       }
             
  {     
-"relation": ["delegate_permission/common.handle_all_urls"],
+
+  {
+      "relation": ["delegate_permission/common.handle_all_urls"],
       "target": {
         "namespace": "android_app",
         "package_name": "io.github.bitacora.twa",
-        "sha256_cert_fingerprints": ["0A:D0:B4:3E:C3:FB:4D:02:EF:25:6E:77:C5:CD:8D:A5:19:4A:E4:1A:36:FA:F9:88:72:02:3A:C3:38:21:52:7D"]
+        "sha256_cert_fingerprints": ["07:86:0D:B7:2D:F5:BF:A7:0C:C9:A1:8B:79:18:5D:77:F1:03:D7:C1:DF:E2:D4:51:F5:C5:C4:D9:A3:5B:19:E2"]
       }
+    }
+
+
       
-}
 ]
