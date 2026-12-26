@@ -1,23 +1,22 @@
 [
-      {
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.manuelmj1.twa",
-        "sha256_cert_fingerprints": ["61:23:F0:2C:84:B9:48:54:04:59:BD:E5:E8:43:7F:26:A9:E7:EA:86:4B:CC:35:A1:A4:79:BC:D1:07:9A:BC:26"]
-      }
-            
- {     
-
   {
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.bitacora.twa",
-        "sha256_cert_fingerprints": ["07:86:0D:B7:2D:F5:BF:A7:0C:C9:A1:8B:79:18:5D:77:F1:03:D7:C1:DF:E2:D4:51:F5:C5:C4:D9:A3:5B:19:E2"]
-      }
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.manuelmj1.twa",
+      "sha256_cert_fingerprints": [
+        "61:23:F0:2C:84:B9:48:54:04:59:BD:E5:E8:43:7F:26:A9:E7:EA:86:4B:CC:35:A1:A4:79:BC:D1:07:9A:BC:26"
+      ]
     }
-
-
-      
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.bitacora.twa",
+      "sha256_cert_fingerprints": [
+        "07:86:0D:B7:2D:F5:BF:A7:0C:C9:A1:8B:79:18:5D:77:F1:03:D7:C1:DF:E2:D4:51:F5:C5:C4:D9:A3:5B:19:E2"
+      ]
+    }
+  }
 ]
